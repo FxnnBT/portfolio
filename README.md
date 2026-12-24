@@ -49,7 +49,7 @@ Zoek op `TODO` — die staan er bewust zichtbaar in in plaats van stilletjes lee
 
 - `lib/site.ts` — je geboortedatum, het publieke domein (`url`), en of het
   opleidingsniveau klopt. E-mail, GitHub en LinkedIn staan er al in.
-- `content/projects.ts` — de stack van **marcelhensema** en **beldiamsterdam**
+- `content/projects.ts` — de stack van **marcelhensema**
   staat op `TODO`: vul in wat je er echt voor gebruikt hebt. Het blok met slug `schoolopdracht` is verder een lege structuur; vul
   de teksten in, zet een screenshot in `public/work/` en verwijs ernaar met
   `image`.
