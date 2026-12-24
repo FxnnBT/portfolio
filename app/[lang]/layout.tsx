@@ -47,10 +47,10 @@ export async function generateMetadata({
         "x-default": "/nl",
       },
     },
+    // Bewust geen title, description of url: elke pagina erft dit blok, en dan
+    // toont een gedeeld cv de homepage. Next vult titel en tekst per pagina in;
+    // het adres staat al in canonical. Het plaatje is opengraph-image.jpg.
     openGraph: {
-      title: dict.meta.title,
-      description: dict.meta.description,
-      url: `/${lang}`,
       siteName: SITE.name,
       locale: lang === "nl" ? "nl_NL" : "en_US",
       type: "website",

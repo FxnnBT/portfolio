@@ -160,6 +160,7 @@ export const projects: Project[] = [
       en: "A bilingual portfolio with a contact form and no database. Runs as a systemd service, alongside fynnworks on the same Raspberry Pi.",
     },
     stack: ["Next.js", "TypeScript", "Tailwind", "systemd", "Raspberry Pi", "Claude Code"],
+    repo: "https://github.com/FxnnBT/portfolio",
     brief: {
       nl: "Ik had een plek nodig die los staat van fynnworks: dat is het bedrijf, dit ben ik. Eén site die tegelijk mijn visitekaartje is en mijn schoolportfolio, zonder dat het één van beide half doet.",
       en: "I needed a place separate from fynnworks: that is the company, this is me. One site that is both my calling card and my school portfolio, without doing either of them halfway.",

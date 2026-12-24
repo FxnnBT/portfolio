@@ -21,6 +21,7 @@ npm test        # controleert de inhoud (zie hieronder)
 | `app/actions.ts`, `lib/contact.ts` | Het contactformulier: versturen via SMTP, en de controles ervoor |
 | `app/globals.css` | Kleuren, typografie, pill-knoppen, alle design-tokens |
 | `deploy/portfolio.service` | systemd-unit voor de Pi, poort 5200 |
+| `app/[lang]/opengraph-image.jpg` | Het plaatje bij een gedeelde link (LinkedIn, WhatsApp), 1200×630 |
 | `public/work/` | Screenshots, `<slug>.jpg`, max ~1600px breed |
 | `public/cv/` | De cv-pdf's, geprint vanaf `/nl/cv` en `/en/cv` |
 
