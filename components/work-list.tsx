@@ -107,9 +107,12 @@ function Card({
   // blijft de kaart één kolom — anders staat de halve kaart leeg en is de
   // "uitlichting" een gat.
   const split = wide && Boolean(project.image)
+  // Maakt de hele kaart klikbaar: de ::after van één link ligt over de kaart
+  // heen. De andere links staan daar met z-10 boven.
+  const stretch = "after:absolute after:inset-0 after:content-['']"
 
   return (
-    <article className="group h-full overflow-hidden rounded-[var(--radius-card)] border border-band-line bg-paper transition-colors duration-300 hover:border-band-muted">
+    <article className="group relative h-full overflow-hidden rounded-[var(--radius-card)] border border-band-line bg-paper transition-colors duration-300 hover:border-band-muted">
       <div
         className={[
           "grid h-full",
@@ -140,13 +143,7 @@ function Card({
               wide ? "text-2xl sm:text-4xl" : "text-xl sm:text-2xl",
             ].join(" ")}
           >
-            {detail ? (
-              <Link href={href} className="transition-opacity hover:opacity-70">
-                {project.title[lang]}
-              </Link>
-            ) : (
-              project.title[lang]
-            )}
+            {project.title[lang]}
           </h3>
 
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-band-muted sm:text-base">
@@ -166,7 +163,10 @@ function Card({
 
           <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm">
             {detail ? (
-              <Link href={href} className="link font-medium">
+              <Link
+                href={href}
+                className={`link font-medium ${project.href ? "relative z-10" : stretch}`}
+              >
                 {dict.work.read}
               </Link>
             ) : null}
@@ -175,7 +175,7 @@ function Card({
                 href={project.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-band-muted transition-colors hover:text-band-fg"
+                className={`inline-flex items-center gap-1 text-band-muted transition-colors group-hover:text-band-fg ${stretch}`}
               >
                 {dict.work.visit}
                 <ArrowUpRight className="size-3.5" />
@@ -186,7 +186,7 @@ function Card({
                 href={project.repo}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-band-muted transition-colors hover:text-band-fg"
+                className="relative z-10 inline-flex items-center gap-1 text-band-muted transition-colors hover:text-band-fg"
               >
                 {dict.work.repo}
                 <ArrowUpRight className="size-3.5" />

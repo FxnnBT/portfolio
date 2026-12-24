@@ -55,8 +55,8 @@ export const projects: Project[] = [
       en: "fynnworks | my own web studio",
     },
     summary: {
-      nl: "Op mijn zestiende een bedrijf ingeschreven en de site die klanten binnenhaalt zelf gebouwd: tweetalig, met contactformulier, klantbriefings en een beheerpagina waar ik werk en reviews vandaan beheer.",
-      en: "I registered a business at sixteen and built the site that brings in the clients myself: bilingual, with a contact form, client briefings and an admin page where I manage work and reviews.",
+      nl: "Op mijn zeventiende een bedrijf ingeschreven en de site die klanten binnenhaalt zelf gebouwd: tweetalig, met contactformulier, klantbriefings en een beheerpagina waar ik werk en reviews vandaan beheer.",
+      en: "I registered a business at seventeen and built the site that brings in the clients myself: bilingual, with a contact form, client briefings and an admin page where I manage work and reviews.",
     },
     stack: ["Next.js", "TypeScript", "Tailwind", "Node", "Linux", "Raspberry Pi", "Claude Code"],
     href: "https://fynnworks.nl",
@@ -124,29 +124,27 @@ export const projects: Project[] = [
     },
   },
   {
-    slug: "beldi-amsterdam",
+    slug: "nap-amsterdam",
     kind: "werk",
     year: "2026",
-    status: { nl: "In aanbouw", en: "In progress" },
     title: {
-      nl: "Webshop voor Marokkaanse waren",
-      en: "Web shop for Moroccan goods",
+      nl: "Site voor een restaurant",
+      en: "Site for a restaurant",
     },
     summary: {
-      nl: "Webshop voor tajines, muntthee, olijfzeep en textiel uit Marokko. De winkel is in aanbouw; er staat nu een wachtpagina die alvast mailadressen verzamelt voor de opening.",
-      en: "Web shop for tagines, mint tea, olive soap and textiles from Morocco. The shop is in the works; a holding page is already collecting email addresses for launch day.",
+      nl: "Nieuwe site voor NAP Amsterdam, een restaurant aan het water in de haven van IJburg. Werkt op elk apparaat, met een kaart die makkelijk leest en een kortere weg naar reserveren en de route.",
+      en: "A new site for NAP Amsterdam, a waterfront restaurant in the IJburg harbour. Works on every device, with a menu that reads easily and a shorter path to booking a table and finding the place.",
     },
-    // TODO: vervang door wat je hier echt gebruikt hebt (bijv. HTML, CSS, JavaScript, PHP).
-    stack: ["HTML", "CSS", "JavaScript", "PHP"],
-    href: "https://beldiamsterdam.com",
-    image: "/work/beldi-amsterdam.jpg",
+    stack: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
+    href: "https://napamsterdam.nl",
+    image: "/work/nap-amsterdam.jpg",
     brief: {
-      nl: "Een winkel die nog moet openen, maar wel nu al gevonden wil worden. In plaats van maanden wachten op een complete webshop staat er eerst een wachtpagina die mailadressen verzamelt, zodat er op de openingsdag al publiek is.",
-      en: "A shop that has yet to open, but wants to be found already. Instead of waiting months for a full web shop, a holding page collects email addresses first, so there is an audience on opening day.",
+      nl: "Ik werk sinds 2024 in de keuken van NAP. Het restaurant wilde een site die op elke telefoon, tablet en laptop goed werkt: de kaart makkelijker lezen, sneller een tafel reserveren en de weg naar de haven vinden. Na de oplevering help ik ze nog steeds de site te verbeteren.",
+      en: "I have worked in NAP's kitchen since 2024. The restaurant wanted a site that works well on every phone, tablet and laptop: an easier menu to read, a quicker way to book a table and to find the way to the harbour. Since launch I still help them keep improving the site.",
     },
     learned: {
-      nl: "Iets kleins dat vandaag live staat is meer waard dan iets compleets over drie maanden. TODO: aanvullen zodra de webshop zelf af is.",
-      en: "Something small that is live today is worth more than something complete in three months. TODO: expand once the shop itself is finished.",
+      nl: "Hoe je een site maakt die al bestaat. NAP had al een site, maar die was verouderd. Ik heb hem van de grond af opnieuw opgebouwd.",
+      en: "How to build a site that already exists. NAP already had one, but it was outdated, so I rebuilt it from the ground up.",
     },
   },
   {
@@ -158,8 +156,8 @@ export const projects: Project[] = [
       en: "This site",
     },
     summary: {
-      nl: "Tweetalige portfolio zonder formulier of database. Draait als systemd-service, naast fynnworks op dezelfde Raspberry Pi.",
-      en: "A bilingual portfolio with no form and no database. Runs as a systemd service, alongside fynnworks on the same Raspberry Pi.",
+      nl: "Tweetalige portfolio met een contactformulier, zonder database. Draait als systemd-service, naast fynnworks op dezelfde Raspberry Pi.",
+      en: "A bilingual portfolio with a contact form and no database. Runs as a systemd service, alongside fynnworks on the same Raspberry Pi.",
     },
     stack: ["Next.js", "TypeScript", "Tailwind", "systemd", "Raspberry Pi", "Claude Code"],
     brief: {
@@ -168,16 +166,16 @@ export const projects: Project[] = [
     },
     process: [
       {
-        nl: "Eerst geschrapt: geen contactformulier, geen database, geen beheerpagina. Alles wat er niet is kan ook niet stukgaan, en op een Pi die al een tweede site draait telt dat.",
-        en: "Cut things first: no contact form, no database, no admin page. Whatever is not there cannot break, and on a Pi already running a second site that counts.",
+        nl: "Eerst geschrapt: geen database, geen beheerpagina. Alles wat er niet is kan ook niet stukgaan, en op een Pi die al een tweede site draait telt dat. Het contactformulier kwam er later bij: dat stuurt een mail en slaat niets op.",
+        en: "Cut things first: no database, no admin page. Whatever is not there cannot break, and on a Pi already running a second site that counts. The contact form came later: it sends an email and stores nothing.",
       },
       {
-        nl: "Eerste ontwerp was donker en zwaar. Dat werkte niet: het voelde leeg en het las als een template. Opnieuw begonnen met een lichte opzet, koppen op een licht gewicht in plaats van vet, en zwarte volvlaksecties om ritme in de pagina te brengen.",
-        en: "The first design was dark and heavy. It did not work: it felt empty and read like a template. Started over with a light layout, headings at a light weight instead of bold, and full-bleed black sections to give the page rhythm.",
+        nl: "Het eerste ontwerp was donker en zwaar. Dat werkte niet: het voelde leeg en het las als een template. Nu is de site standaard licht, met een knop voor donker, en wisselen de secties van tint om ritme in de pagina te brengen.",
+        en: "The first design was dark and heavy. It did not work: it felt empty and read like a template. Now the site is light by default, with a switch for dark, and the sections alternate in shade to give the page rhythm.",
       },
       {
-        nl: "Eén testbestand dat controleert wat echt stuk kan: dubbele slugs en teksten die wel in het Nederlands maar niet in het Engels bestaan. Dat is de fout die je zelf nooit ziet.",
-        en: "One test file checking what can genuinely break: duplicate slugs, and text that exists in Dutch but not in English. That is the mistake you never spot yourself.",
+        nl: "Tests die controleren wat echt stuk kan: dubbele slugs, teksten die wel in het Nederlands maar niet in het Engels bestaan, en foute invoer in het contactformulier. Een ontbrekende vertaling is de fout die je zelf nooit ziet.",
+        en: "Tests for what can genuinely break: duplicate slugs, text that exists in Dutch but not in English, and bad input in the contact form. A missing translation is the mistake you never spot yourself.",
       },
     ],
     learned: {
